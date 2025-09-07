@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DataTypes in JS</title>
+    </head>
+    <body>
+        <button onclick = "myfuncation()">Try it</button>
+        <p id="hour"></p>
+        <p id="greet"></p>
+        <script>
+        function myfuncation(){
+            var gar;
+            var time=new Date().getHours();
+            if (time < 10){
+                gar = "Good morning";
+            }
+            else if (time < 20){
+                gar ="Good day";
+            }
+            else {
+                gar = "Good Evening";
+            }
+            document.getElementById("hour").innerHTML = time;
+            document.getElementById("greet").innerHTML = gar;
+
+        }
+        </script>
+    </body>
+</html>
